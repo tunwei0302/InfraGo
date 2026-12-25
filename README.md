@@ -64,7 +64,6 @@ The application is structured around a 4-member modular distribution, ensuring c
 ```
 
 ### Module 1: Trip Planner & Maps (UI, Navigation & Location-Based Services)
-* **Assigned Role:** Member 1 (The UI & Navigation Expert)
 * **Primary Scope:** Renders the primary map canvas, manages real-time GPS tracking, and handles screen routing.
 * **Technical Implementation:**
   * Uses a multi-child `Stack` widget overlaying UI control cards and floating action buttons over an interactive map canvas (`flutter_map` or `google_maps_flutter`).
@@ -72,7 +71,6 @@ The application is structured around a 4-member modular distribution, ensuring c
   * Controls screen routing using Flutter's `Navigator` stack (`Navigator.push()` and `Navigator.pop()`) to transition between map views and detailed transit schedules.
 
 ### Module 2: Rider Booking & Forms (Forms, Inputs & Hardware Integration)
-* **Assigned Role:** Member 2 (The Input & Hardware Expert)
 * **Primary Scope:** Manages ride package selections, passenger instructions, camera landmark attachments, and confirmation modals.
 * **Technical Implementation:**
   * Form management built using native `Form` widgets bound to a `GlobalKey<FormState>()`.
@@ -81,7 +79,6 @@ The application is structured around a 4-member modular distribution, ensuring c
   * Employs `showDialog()` with custom `AlertDialog` widgets and `SnackBar` elements for interactive checkout confirmations and status alerts.
 
 ### Module 3: Driver Hub & Available Orders (Driver Operations & Dispatch)
-* **Assigned Role:** Member 3 (The Driver Operations Expert)
 * **Primary Scope:** Provides the Driver Profile view, Online/Offline master toggle switch, and incoming order dispatch feed.
 * **Technical Implementation:**
   * Features a master switch control (`Switch` / `StatefulWidget`) toggling driver status between Online and Offline.
@@ -90,7 +87,6 @@ The application is structured around a 4-member modular distribution, ensuring c
   * Integrates driver identity verification mechanisms using camera photo capture for vehicle road tax and identity validation.
 
 ### Module 4: Global State, Open Data Analytics & Rewards (State, Async Networking & Persistence)
-* **Assigned Role:** Member 4 (The Data, Network & State Expert)
 * **Primary Scope:** Controls the global role switcher, executes asynchronous REST API queries to `data.gov.my`, and manages persistent local storage.
 * **Technical Implementation:**
   * **Global State Management:** Uses `Provider` with `ChangeNotifier` to seamlessly switch the application viewport between Commuter Mode and Driver Mode globally without destroying widget tree states.
